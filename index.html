@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRMS - Criminal Records Management System</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">CRMS <span>Portal</span></a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="records.html">Records</a>
+        <a href="cases.html">Active Cases</a>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+      </nav>
+      <div id="navUserStatus" class="nav-user"></div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <p class="hero-tag">Central Law Enforcement Archive</p>
+      <h1>Criminal Records Management System</h1>
+      <p class="hero-subtitle">
+        A centralized web portal for browsing archived criminal records, tracking active investigations, and managing authorized officer access.
+      </p>
+      <div class="hero-actions">
+        <a href="records.html" class="btn btn-primary">Search Records</a>
+        <a href="cases.html" class="btn btn-outline">View Active Cases</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-section">
+    <section class="stats-grid">
+      <div class="stat-card">
+        <h3>1,248</h3>
+        <p>Archived Records</p>
+      </div>
+      <div class="stat-card">
+        <h3>42</h3>
+        <p>Active Investigations</p>
+      </div>
+      <div class="stat-card">
+        <h3>916</h3>
+        <p>Resolved Cases</p>
+      </div>
+      <div class="stat-card">
+        <h3>185</h3>
+        <p>Authorized Officers</p>
+      </div>
+    </section>
+
+    <section class="features-section">
+      <h2 class="section-title">System Modules</h2>
+      <div class="card-grid">
+        <article class="info-card">
+          <h3>Criminal Records Directory</h3>
+          <p>
+            Search and filter archived offender profiles by name, record ID, offense type, location, or current custody status.
+          </p>
+          <a href="records.html" class="text-link">Open Directory &rarr;</a>
+        </article>
+
+        <article class="info-card">
+          <h3>Active Case Files</h3>
+          <p>
+            Monitor ongoing investigations across cybercrime, financial fraud, robbery, and missing persons units with expandable case notes.
+          </p>
+          <a href="cases.html" class="text-link">Inspect Cases &rarr;</a>
+        </article>
+
+        <article class="info-card">
+          <h3>Officer Authentication</h3>
+          <p>
+            Register new personnel accounts with badge ID validation and sign in to access your officer session dashboard.
+          </p>
+          <a href="register.html" class="text-link">Officer Registration &rarr;</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>CRMS Web Project &copy; 2026 &mdash; All names, badge numbers, and case files shown on this site are entirely fictional.</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

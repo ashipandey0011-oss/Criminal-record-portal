@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - CRMS</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">CRMS <span>Portal</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="records.html">Records</a>
+        <a href="cases.html">Active Cases</a>
+        <a href="register.html">Register</a>
+        <a href="login.html" class="active">Login</a>
+      </nav>
+      <div id="navUserStatus" class="nav-user"></div>
+    </div>
+  </header>
+
+  <main class="container auth-section">
+    <div id="loginBox" class="auth-card">
+      <h1>Officer Login</h1>
+      <p class="auth-subtitle">Sign in using your registered email and password.</p>
+
+      <div id="loginMessage" class="alert hidden"></div>
+
+      <form id="loginForm" autocomplete="off" novalidate>
+        <div class="form-group">
+          <label for="loginEmail">Official Email</label>
+          <input type="email" id="loginEmail" placeholder="officer@crms.gov" autocomplete="off" required>
+        </div>
+
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" placeholder="Enter your password" autocomplete="new-password" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Sign In</button>
+      </form>
+
+      <div class="demo-box">
+        <strong>Demo Credentials:</strong><br>
+        Email: <code>admin@crms.gov</code> &bull; Password: <code>admin123</code>
+      </div>
+
+      <p class="auth-footer">Need an account? <a href="register.html">Register here</a></p>
+    </div>
+
+    <div id="dashboardBox" class="auth-card hidden">
+      <span class="badge badge-success">Session Active</span>
+      <h1 id="welcomeOfficer">Welcome, Officer</h1>
+      <p id="welcomeBadge" class="auth-subtitle">Badge ID: OFF-0001</p>
+      <p class="session-text">
+        You are currently signed in to the Criminal Records Management System. You can review archived offender profiles or inspect active case files.
+      </p>
+      <div class="session-actions">
+        <a href="records.html" class="btn btn-primary">Go to Records</a>
+        <button type="button" id="logoutBtn" class="btn btn-danger">Logout</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>CRMS Web Project &copy; 2026 &mdash; Local browser demonstration only.</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

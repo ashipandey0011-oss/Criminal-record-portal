@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - CRMS</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">CRMS <span>Portal</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="records.html">Records</a>
+        <a href="cases.html">Active Cases</a>
+        <a href="register.html" class="active">Register</a>
+        <a href="login.html">Login</a>
+      </nav>
+      <div id="navUserStatus" class="nav-user"></div>
+    </div>
+  </header>
+
+  <main class="container auth-section">
+    <div class="auth-card">
+      <h1>Officer Registration</h1>
+      <p class="auth-subtitle">Create a new authorized account to sign in to the CRMS portal.</p>
+
+      <div id="registerMessage" class="alert hidden"></div>
+
+      <form id="registerForm" novalidate>
+        <div class="form-group">
+          <label for="regName">Full Name</label>
+          <input type="text" id="regName" placeholder="e.g. Inspector Rajeev Mehta" required>
+        </div>
+
+        <div class="form-group">
+          <label for="regBadge">Badge / Officer ID</label>
+          <input type="text" id="regBadge" placeholder="e.g. OFF-4021" required>
+        </div>
+
+        <div class="form-group">
+          <label for="regEmail">Official Email</label>
+          <input type="email" id="regEmail" placeholder="officer@crms.gov" required>
+        </div>
+
+        <div class="form-group">
+          <label for="regPassword">Password</label>
+          <input type="password" id="regPassword" placeholder="Minimum 6 characters" required>
+        </div>
+
+        <div class="form-group">
+          <label for="regConfirm">Confirm Password</label>
+          <input type="password" id="regConfirm" placeholder="Re-enter password" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Create Account</button>
+      </form>
+
+      <p class="auth-footer">Already registered? <a href="login.html">Login here</a></p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>CRMS Web Project &copy; 2026 &mdash; Local browser demonstration only.</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

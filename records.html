@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Records Directory - CRMS</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">CRMS <span>Portal</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="records.html" class="active">Records</a>
+        <a href="cases.html">Active Cases</a>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+      </nav>
+      <div id="navUserStatus" class="nav-user"></div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Criminal Records Directory</h1>
+      <p>Filter archived entries by keyword or current legal status.</p>
+    </div>
+  </section>
+
+  <main class="container main-section">
+    <div class="controls-bar">
+      <input
+        type="text"
+        id="searchInput"
+        class="search-input"
+        placeholder="Search by ID, name, offense, or city..."
+      >
+      <select id="statusFilter" class="filter-select">
+        <option value="all">All Statuses</option>
+        <option value="wanted">Wanted</option>
+        <option value="in custody">In Custody</option>
+        <option value="under investigation">Under Investigation</option>
+        <option value="released">Released</option>
+      </select>
+    </div>
+
+    <p id="recordCount" class="record-count">Showing 8 records</p>
+
+    <div class="table-wrapper">
+      <table class="records-table">
+        <thead>
+          <tr>
+            <th>Record ID</th>
+            <th>Full Name</th>
+            <th>Primary Offense</th>
+            <th>Location</th>
+            <th>Date Filed</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="recordsTableBody">
+          <tr data-status="wanted">
+            <td>CR-2026-014</td>
+            <td>Vikram Rathore</td>
+            <td>Wire Fraud &amp; Identity Theft</td>
+            <td>Jaipur</td>
+            <td>2026-09-12</td>
+            <td><span class="badge badge-danger">Wanted</span></td>
+          </tr>
+          <tr data-status="in custody">
+            <td>CR-2026-029</td>
+            <td>Karan Singh</td>
+            <td>Armed Commercial Burglary</td>
+            <td>Mumbai</td>
+            <td>2026-07-04</td>
+            <td><span class="badge badge-primary">In Custody</span></td>
+          </tr>
+          <tr data-status="under investigation">
+            <td>CR-2026-041</td>
+            <td>Neha Kulkarni</td>
+            <td>Unauthorized Network Intrusion</td>
+            <td>Bengaluru</td>
+            <td>2026-10-19</td>
+            <td><span class="badge badge-warning">Under Investigation</span></td>
+          </tr>
+          <tr data-status="released">
+            <td>CR-2025-188</td>
+            <td>Shivam Rastogi</td>
+            <td>Document Forgery</td>
+            <td>Delhi</td>
+            <td>2025-11-22</td>
+            <td><span class="badge badge-success">Released</span></td>
+          </tr>
+          <tr data-status="wanted">
+            <td>CR-2026-053</td>
+            <td>Rohan Deshmukh</td>
+            <td>Vehicle Theft Syndicate</td>
+            <td>Pune</td>
+            <td>2026-08-30</td>
+            <td><span class="badge badge-danger">Wanted</span></td>
+          </tr>
+          <tr data-status="in custody">
+            <td>CR-2026-067</td>
+            <td>Krish Kapoor</td>
+            <td>Counterfeit Currency Distribution</td>
+            <td>Chennai</td>
+            <td>2026-06-15</td>
+            <td><span class="badge badge-primary">In Custody</span></td>
+          </tr>
+          <tr data-status="under investigation">
+            <td>CR-2026-072</td>
+            <td>Arjun Malhotra</td>
+            <td>Corporate Embezzlement</td>
+            <td>Hyderabad</td>
+            <td>2026-11-03</td>
+            <td><span class="badge badge-warning">Under Investigation</span></td>
+          </tr>
+          <tr data-status="released">
+            <td>CR-2025-204</td>
+            <td>Sonia Gill</td>
+            <td>Trespassing &amp; Property Damage</td>
+            <td>Chandigarh</td>
+            <td>2025-12-08</td>
+            <td><span class="badge badge-success">Released</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p id="noResults" class="no-results hidden">No matching records found. Try a different keyword or status filter.</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>CRMS Web Project &copy; 2026 &mdash; Fictional dataset created for educational demonstration.</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
+       

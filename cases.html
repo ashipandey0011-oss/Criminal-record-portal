@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Active Cases - CRMS</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">CRMS <span>Portal</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="records.html">Records</a>
+        <a href="cases.html" class="active">Active Cases</a>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+      </nav>
+      <div id="navUserStatus" class="nav-user"></div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Active Case Files</h1>
+      <p>Select a division below to filter active investigations and expand field notes.</p>
+    </div>
+  </section>
+
+  <main class="container main-section">
+    <div class="filter-buttons">
+      <button type="button" class="filter-btn active" data-filter="all">All Divisions</button>
+      <button type="button" class="filter-btn" data-filter="cybercrime">Cybercrime</button>
+      <button type="button" class="filter-btn" data-filter="fraud">Financial Fraud</button>
+      <button type="button" class="filter-btn" data-filter="robbery">Robbery</button>
+      <button type="button" class="filter-btn" data-filter="missing">Missing Persons</button>
+    </div>
+
+    <div class="card-grid" id="casesGrid">
+      <article class="case-card" data-category="cybercrime">
+        <div class="case-header">
+          <span class="case-id">CASE #CYB-409</span>
+          <span class="badge badge-danger">High Priority</span>
+        </div>
+        <h3>Metro Transit Server Breach</h3>
+        <p class="case-meta"><strong>Division:</strong> Cybercrime &bull; <strong>Lead:</strong> Insp. K. Verma</p>
+        <p>Unauthorized access detected on regional ticketing servers causing a 4-hour outage and suspected credential theft.</p>
+        <div class="case-notes hidden">
+          <p><strong>Field Notes:</strong> Forensic logs traced initial entry to a compromised vendor VPN account. IP logs handed to digital forensics unit.</p>
+        </div>
+        <button type="button" class="btn btn-small toggle-notes-btn">Show Case Notes</button>
+      </article>
+
+      <article class="case-card" data-category="fraud">
+        <div class="case-header">
+          <span class="case-id">CASE #FRD-218</span>
+          <span class="badge badge-warning">Medium Priority</span>
+        </div>
+        <h3>Shell Company Invoice Scheme</h3>
+        <p class="case-meta"><strong>Division:</strong> Financial Fraud &bull; <strong>Lead:</strong> Det. R. Nair</p>
+        <p>Multiple fictitious supply invoices were used to divert procurement funds across three regional warehouses.</p>
+        <div class="case-notes hidden">
+          <p><strong>Field Notes:</strong> Bank transaction statements from Q2 and Q3 have been subpoenaed. Two suspect accounts frozen pending audit.</p>
+        </div>
+        <button type="button" class="btn btn-small toggle-notes-btn">Show Case Notes</button>
+      </article>
+
+      <article class="case-card" data-category="robbery">
+        <div class="case-header">
+          <span class="case-id">CASE #ROB-112</span>
+          <span class="badge badge-danger">High Priority</span>
+        </div>
+        <h3>Central Avenue Armored Van Heist</h3>
+        <p class="case-meta"><strong>Division:</strong> Robbery &bull; <strong>Lead:</strong> Insp. A. Khan</p>
+        <p>Three masked suspects intercepted a cash transit vehicle near Sector 14 traffic junction at 07:45 AM.</p>
+        <div class="case-notes hidden">
+          <p><strong>Field Notes:</strong> CCTV footage from adjacent highway toll booths captured a dark hatchback switching license plates.</p>
+        </div>
+        <button type="button" class="btn btn-small toggle-notes-btn">Show Case Notes</button>
+      </article>
+
+      <article class="case-card" data-category="missing">
+        <div class="case-header">
+          <span class="case-id">CASE #MIS-305</span>
+          <span class="badge badge-danger">High Priority</span>
+        </div>
+        <h3>Disappearance Near North Ridge Trail</h3>
+        <p class="case-meta"><strong>Division:</strong> Missing Persons &bull; <strong>Lead:</strong> Sgt. M. Sharma</p>
+        <p>Solo hiker last checked in at base camp on October 28; rented vehicle remains parked at the trailhead.</p>
+        <div class="case-notes hidden">
+          <p><strong>Field Notes:</strong> Search teams completed sweep of east trail sector. Mobile tower ping data requested from carrier.</p>
+        </div>
+        <button type="button" class="btn btn-small toggle-notes-btn">Show Case Notes</button>
+      </article>
+
+      <article class="case-card" data-category="cybercrime">
+        <div class="case-header">
+          <span class="case-id">CASE #CYB-415</span>
+          <span class="badge badge-warning">Medium Priority</span>
+        </div>
+        <h3>Coordinated Phishing Portal Network</h3>
+        <p class="case-meta"><strong>Division:</strong> Cybercrime &bull; <strong>Lead:</strong> Det. P. Iyer</p>
+        <p>Clone banking websites targeting local retail merchants via fake SMS verification links.</p>
+        <div class="case-notes hidden">
+          <p><strong>Field Notes:</strong> Twelve spoofed domains flagged for takedown. Coordinating with telecom providers to block bulk sender IDs.</p>
+        </div>
+        <button type="button" class="btn btn-small toggle-notes-btn">Show Case Notes</button>
+      </article>
+
+      <article class="case-card" data-category="robbery">
+        <div class="case-header">
+          <span class="case-id">CASE #ROB-127</span>
+          <span class="badge badge-primary">Standard Priority</span>
+        </div>
+        <h3>Old Town Jewelry Vault Break-In</h3>
+        <p class="case-meta"><strong>Division:</strong> Robbery &bull; <strong>Lead:</strong> Insp. S. Kapoor</p>
+        <p>Overnight entry through adjacent vacant storefront; alarm wiring was disabled prior to entry.</p>
+        <div class="case-notes hidden">
+          <p><strong>Field Notes:</strong> Tool marks recovered from rear concrete wall match an unresolved burglary from January.</p>
+        </div>
+        <button type="button" class="btn btn-small toggle-notes-btn">Show Case Notes</button>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>CRMS Web Project &copy; 2026 &mdash; Fictional case summaries for educational demonstration.</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
